@@ -200,10 +200,7 @@ If you have “kata-runtime” installed, run this command to check if your host
 kata-runtime kata-check
 ```
 
-`RuntimeClass` is a feature for selecting the container runtime configuration to use to run a pod’s containers that is supported since `containerd` v1.2.0.  If your `containerd` version is later than v1.2.0, you have two choices to configure `containerd` to use Kata Containers:
-
-- Kata Containers as a RuntimeClass
-- Kata Containers as a runtime for untrusted workloads
+`RuntimeClass` is a feature for selecting the container runtime configuration to use to run a pod’s containers that is supported since `containerd` v1.2.0.  If your `containerd` version is later than v1.2.0, you can configure `containerd` to use Kata Containers as a runtime for untrusted workloads.
 
 Suppose you have configured Kata Containers as the runtime for untrusted workloads. In order to verify whether it works on your edge node, you can run:
 
