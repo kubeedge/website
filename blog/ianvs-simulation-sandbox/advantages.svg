@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="1200" height="600" fill="#0b1f3a"/>
+
+  <text x="60" y="70" fill="#ffffff" font-size="32" font-weight="800">What you get with the Ianvs simulation sandbox</text>
+  <text x="60" y="106" fill="#b9cdf0" font-size="18">One laptop, one command. No edge boards to buy, no lab to book.</text>
+
+  <!-- 1: simulated device -->
+  <rect x="60" y="140" width="346" height="390" rx="14" fill="#0f2b52" stroke="#3b5f93" stroke-width="2"/>
+  <circle cx="96" cy="181" r="20" fill="#178a5a"/>
+  <text x="96" y="188" fill="#ffffff" font-size="20" font-weight="800" text-anchor="middle">1</text>
+  <text x="128" y="189" fill="#ffffff" font-size="22" font-weight="800">No hardware to buy</text>
+  <text x="84" y="226" fill="#b9cdf0" font-size="15">Give each test case the limits of a device</text>
+
+  <g font-size="16">
+    <text x="84" y="270" fill="#d6e2f7">Memory</text>
+    <text x="382" y="270" fill="#7ee2a8" font-weight="700" text-anchor="end">6 GiB</text>
+    <line x1="84" y1="287" x2="382" y2="287" stroke="#3b5f93" stroke-width="6" stroke-linecap="round"/>
+    <line x1="84" y1="287" x2="263" y2="287" stroke="#7fb3ff" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="263" cy="287" r="8" fill="#ffffff"/>
+
+    <text x="84" y="330" fill="#d6e2f7">CPU</text>
+    <text x="382" y="330" fill="#7ee2a8" font-weight="700" text-anchor="end">2 cores</text>
+    <line x1="84" y1="347" x2="382" y2="347" stroke="#3b5f93" stroke-width="6" stroke-linecap="round"/>
+    <line x1="84" y1="347" x2="233" y2="347" stroke="#7fb3ff" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="233" cy="347" r="8" fill="#ffffff"/>
+
+    <text x="84" y="390" fill="#d6e2f7">Bandwidth</text>
+    <text x="382" y="390" fill="#7ee2a8" font-weight="700" text-anchor="end">50 Mbps</text>
+    <line x1="84" y1="407" x2="382" y2="407" stroke="#3b5f93" stroke-width="6" stroke-linecap="round"/>
+    <line x1="84" y1="407" x2="203" y2="407" stroke="#7fb3ff" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="203" cy="407" r="8" fill="#ffffff"/>
+
+    <text x="84" y="450" fill="#d6e2f7">Latency</text>
+    <text x="382" y="450" fill="#7ee2a8" font-weight="700" text-anchor="end">20 ms</text>
+    <line x1="84" y1="467" x2="382" y2="467" stroke="#3b5f93" stroke-width="6" stroke-linecap="round"/>
+    <line x1="84" y1="467" x2="158" y2="467" stroke="#7fb3ff" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="158" cy="467" r="8" fill="#ffffff"/>
+  </g>
+  <text x="84" y="508" fill="#b9cdf0" font-size="14">A memory limit is a hard limit: swap is off</text>
+
+  <!-- 2: system metrics -->
+  <rect x="427" y="140" width="346" height="390" rx="14" fill="#0f2b52" stroke="#3b5f93" stroke-width="2"/>
+  <circle cx="463" cy="181" r="20" fill="#178a5a"/>
+  <text x="463" y="188" fill="#ffffff" font-size="20" font-weight="800" text-anchor="middle">2</text>
+  <text x="495" y="189" fill="#ffffff" font-size="22" font-weight="800">System metrics</text>
+  <text x="451" y="226" fill="#b9cdf0" font-size="15">Measured next to accuracy, per test case</text>
+
+  <rect x="447" y="245" width="306" height="48" rx="10" fill="#1e5aa8"/>
+  <text x="465" y="275" fill="#cfe0ff" font-size="15">Accuracy (F1 score)</text>
+  <text x="735" y="276" fill="#ffffff" font-size="19" font-weight="800" text-anchor="end">0.868</text>
+  <text x="600" y="316" fill="#7ee2a8" font-size="13" text-anchor="middle">+ on the same leaderboard row</text>
+
+  <g>
+    <rect x="447" y="327" width="149" height="52" rx="10" fill="#123a2c" stroke="#7ee2a8"/>
+    <text x="459" y="346" fill="#b9cdf0" font-size="12">Run time</text>
+    <text x="459" y="369" fill="#ffffff" font-size="17" font-weight="700">494 s</text>
+    <rect x="604" y="327" width="149" height="52" rx="10" fill="#123a2c" stroke="#7ee2a8"/>
+    <text x="616" y="346" fill="#b9cdf0" font-size="12">Peak memory</text>
+    <text x="616" y="369" fill="#ffffff" font-size="17" font-weight="700">4.8 GB</text>
+
+    <rect x="447" y="387" width="149" height="52" rx="10" fill="#123a2c" stroke="#7ee2a8"/>
+    <text x="459" y="406" fill="#b9cdf0" font-size="12">CPU</text>
+    <text x="459" y="429" fill="#ffffff" font-size="17" font-weight="700">84% of 2 cores</text>
+    <rect x="604" y="387" width="149" height="52" rx="10" fill="#123a2c" stroke="#7ee2a8"/>
+    <text x="616" y="406" fill="#b9cdf0" font-size="12">Network</text>
+    <text x="616" y="429" fill="#ffffff" font-size="17" font-weight="700">50 Mbps · 20 ms</text>
+
+    <rect x="447" y="447" width="149" height="52" rx="10" fill="#123a2c" stroke="#7ee2a8"/>
+    <text x="459" y="466" fill="#b9cdf0" font-size="12">Disk</text>
+    <text x="459" y="489" fill="#ffffff" font-size="17" font-weight="700">read · write</text>
+    <rect x="604" y="447" width="149" height="52" rx="10" fill="#0f2b52" stroke="#7fb3ff" stroke-dasharray="5 4"/>
+    <text x="616" y="466" fill="#b9cdf0" font-size="12">GPU</text>
+    <text x="616" y="489" fill="#b9cdf0" font-size="17" font-weight="700">with a GPU</text>
+  </g>
+
+  <!-- 3: distributed cluster in containers -->
+  <rect x="794" y="140" width="346" height="390" rx="14" fill="#0f2b52" stroke="#3b5f93" stroke-width="2"/>
+  <circle cx="830" cy="181" r="20" fill="#178a5a"/>
+  <text x="830" y="188" fill="#ffffff" font-size="20" font-weight="800" text-anchor="middle">3</text>
+  <text x="862" y="189" fill="#ffffff" font-size="22" font-weight="800">Cluster in a laptop</text>
+  <text x="818" y="226" fill="#b9cdf0" font-size="15">Cloud and edge nodes are containers</text>
+
+  <rect x="822" y="248" width="290" height="188" rx="10" fill="#0a1a33" stroke="#7fb3ff" stroke-width="2"/>
+  <path d="M806 436 h322 l-18 18 h-286 z" fill="#2a4a7a"/>
+
+  <rect x="840" y="266" width="254" height="56" rx="8" fill="#1e5aa8"/>
+  <text x="967" y="290" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">Cloud node</text>
+  <text x="967" y="309" fill="#cfe0ff" font-size="12" text-anchor="middle">Kubernetes · KubeEdge cloudcore · Sedna</text>
+
+  <g stroke="#7fb3ff" stroke-width="2" stroke-dasharray="4 4">
+    <line x1="877" y1="322" x2="877" y2="356"/>
+    <line x1="967" y1="322" x2="967" y2="356"/>
+    <line x1="1057" y1="322" x2="1057" y2="356"/>
+  </g>
+  <rect x="840" y="356" width="74" height="60" rx="8" fill="#178a5a"/>
+  <rect x="930" y="356" width="74" height="60" rx="8" fill="#178a5a" opacity="0.75"/>
+  <rect x="1020" y="356" width="74" height="60" rx="8" fill="#178a5a" opacity="0.75"/>
+  <g text-anchor="middle">
+    <text x="877" y="383" fill="#ffffff" font-size="15" font-weight="700">edge0</text>
+    <text x="967" y="383" fill="#ffffff" font-size="15" font-weight="700">edge1</text>
+    <text x="1057" y="383" fill="#ffffff" font-size="15" font-weight="700">edge2</text>
+    <text x="877" y="402" fill="#d4f5e3" font-size="11">KubeEdge</text>
+    <text x="967" y="402" fill="#d4f5e3" font-size="11">KubeEdge</text>
+    <text x="1057" y="402" fill="#d4f5e3" font-size="11">KubeEdge</text>
+  </g>
+  <text x="967" y="486" fill="#d6e2f7" font-size="16" text-anchor="middle">Ready in about 4 minutes</text>
+  <text x="967" y="510" fill="#d6e2f7" font-size="16" text-anchor="middle">Removed in 6 seconds</text>
+
+  <text x="60" y="566" fill="#b9cdf0" font-size="14">Card 2: pcb-aoi defect detection (FPN) on a simulated edge node with 2 CPU cores, 6 GiB, 50 Mbps and 20 ms. GPU metrics need a GPU in the cluster.</text>
+  <text x="1140" y="590" fill="#6f8bb8" font-size="13" text-anchor="end">KubeEdge-Ianvs Simulation Sandbox</text>
+</svg>
