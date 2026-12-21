@@ -82,7 +82,23 @@ spec:
       ...
 ```
 
-现在我们提供了Influx2、Redis、TDengine数据库接口，后续我们会添加更多的数据库。
+现在我们提供了Influx2、Redis、TDengine、IoTDB数据库接口，后续我们会添加更多的数据库。
+
+使用 Apache IoTDB 时，配置 `iotdb` 数据库方式，并通过 `model` 选择数据模型（`table` 或 `tree`）：
+
+```yaml
+      pushMethod:
+        dbMethod:
+          iotdb:
+            iotdbClientConfig:
+              addr: 127.0.0.1:6667
+              database: kubeedge
+              userName: root
+              model: table
+```
+
+IoTDB 密码从 mapper 容器的 `IOTDB_PASSWORD` 环境变量读取，未设置时回退到 `PASSWORD`。
+目标数据库需预先创建，配置的用户需要具备创建表或时间序列以及写入数据的权限。
 
 #### 拉取数据
 我们创建HTTP服务用以提供API拉取功能，支持直接从设备拉取设备数据。下面列出的 URL 以本地 IP 的形式给出。你可以从Mapper可访问的任何网络使用这些服务。

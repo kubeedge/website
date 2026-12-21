@@ -92,7 +92,23 @@ spec:
       ...
 ```
 
-Now we provide Influx2,Redis,TDengine database interfaces, we will add more databases later.
+Now we provide Influx2,Redis,TDengine,IoTDB database interfaces, we will add more databases later.
+
+For Apache IoTDB, configure the `iotdb` database method and choose the data model with `model` (`table` or `tree`):
+
+```yaml
+      pushMethod:
+        dbMethod:
+          iotdb:
+            iotdbClientConfig:
+              addr: 127.0.0.1:6667
+              database: kubeedge
+              userName: root
+              model: table
+```
+
+The IoTDB password is read from the `IOTDB_PASSWORD` environment variable of the mapper container, falling back to `PASSWORD`.
+The database must exist beforehand, and the configured user needs permission to create tables or timeseries and write data.
 
 #### Pull
 The HTTP server was created to provide API services. It supports directly obtaining device data from the device.
