@@ -16,13 +16,13 @@ eventbus subscribes to the following topics:
 ```
 - $hw/events/upload/#
 - SYS/dis/upload_records
-- SYS/dis/upload_records/+
-- $hw/event/node/+/membership/get
-- $hw/event/node/+/membership/get/+
-- $hw/events/device/+/state/update
-- $hw/events/device/+/state/update/+
-- $hw/event/device/+/twin/+
+- $hw/events/node/+/membership/get
+- $hw/events/device/+/+/state/update
+- $hw/events/device/+/+/twin/+
+- +/user/#
 ```
+In the device topics, the first two `+` are the namespace and name of the device.
+
 Note: topic wildcards
 
 | wildcard  |  Description |
