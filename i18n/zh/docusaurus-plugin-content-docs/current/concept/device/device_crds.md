@@ -55,8 +55,8 @@ spec:
   nodeName: worker-node1
   properties:
     - name: temp
-      collectCycle: 10000000000  # The frequency of reporting data to the cloud, once every 10 seconds
-      reportCycle: 10000000000   # The frequency of data push to user applications or databases, once every 10 seconds
+      collectCycle: 10000  # The frequency of reporting data to the cloud in milliseconds, once every 10 seconds
+      reportCycle: 10000   # The frequency of data push to user applications or databases in milliseconds, once every 10 seconds
       reportToCloud: true
       desired:
         value: "30"
