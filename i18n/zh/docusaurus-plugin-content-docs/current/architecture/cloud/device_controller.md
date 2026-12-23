@@ -9,9 +9,9 @@ Device Controller是KubeEdge的云端组件，负责设备管理。在KubeEdge�
 
 Device Controller利用**设备模型(Device Model)**和**设备实例(Device Instance)**来实现设备管理：
 
-- **Device Model**：**`Device Model`**描述了设备公开的设备属性以及访问这些属性的属性访问者。Device Model类似于可重复使用的模板，用于创建和管理不同类型的设备。Device Model定义的详细信息可以在[这里](https://github.com/kubeedge/kubeedge/blob/master/docs/proposals/device-crd-v1beta1.md#device-model-type-definition)找到。
+- **Device Model**：**`Device Model`**描述了设备公开的设备属性以及访问这些属性的属性访问者。Device Model类似于可重复使用的模板，用于创建和管理不同类型的设备。Device Model定义的详细信息可以在[这里](https://github.com/kubeedge/kubeedge/blob/master/docs/proposals/sig-device-iot/device-crd-v1beta1.md#device-model-type-definition)找到。
   
-- **Device Instance**：**`Device Instance`**代表一个实际的设备对象。它类似于**`Device Model`**的实例化，并引用模型中定义的属性。Device Instance中device.spec是静态的，而device.status包含动态变化的内容，如设备属性的期望状态和设备报告的实际状态。设备实例定义的详细信息可以在[这里](https://github.com/kubeedge/kubeedge/blob/master/docs/proposals/device-crd-v1beta1.md#device-instance-type-definition)找到。
+- **Device Instance**：**`Device Instance`**代表一个实际的设备对象。它类似于**`Device Model`**的实例化，并引用模型中定义的属性。Device Instance中device.spec是静态的，而device.status包含动态变化的内容，如设备属性的期望状态和设备报告的实际状态。设备实例定义的详细信息可以在[这里](https://github.com/kubeedge/kubeedge/blob/master/docs/proposals/sig-device-iot/device-crd-v1beta1.md#device-instance-type-definition)找到。
 
 **注意**：一些协议的设备模型和设备实例示例可以在 $GOPATH/src/github.com/kubeedge/kubeedge/build/crd-samples/devices 中找到。
 

@@ -139,7 +139,7 @@ sidebar_position: 3
    ```
 
    如果您无法重启 edgecore，请检查是否是由于 `kube-proxy` 的缘故，同时杀死这个进程。 **kubeedge**
-   默认不纳入该进程，我们使用 [edgemesh](https://github.com/kubeedge/kubeedge/blob/master/docs/proposals/edgemesh-design.md) 来进行替代
+   默认不纳入该进程，我们使用 [edgemesh](https://github.com/kubeedge/kubeedge/blob/master/docs/proposals/sig-networking/edgemesh-design.md) 来进行替代
 
    **注意：** 可以考虑避免 `kube-proxy` 部署在 edgenode 上。有两种解决方法：
 
