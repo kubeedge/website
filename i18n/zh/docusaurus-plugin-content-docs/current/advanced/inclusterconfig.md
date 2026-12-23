@@ -13,7 +13,7 @@ unable to load in-cluster configuration, KUBERNETES_SERVICE_HOST and KUBERNETES_
 
 从KubeEdge v1.17.0起, KubeEdge开始支持边缘pods使用`in-cluster config`机制访问Kube-APIServer. 如果您需要使用该特性，请参考下面的步骤。
 
-您也可以参考[in-cluster config特性proposal](https://github.com/kubeedge/kubeedge/blob/master/docs/proposals/inclusterconfig.md) 来了解关于该特性的设计与实现.
+您也可以参考[in-cluster config特性proposal](https://github.com/kubeedge/kubeedge/blob/master/docs/proposals/sig-node/inclusterconfig.md) 来了解关于该特性的设计与实现.
 
 
 ## 操作步骤

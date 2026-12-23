@@ -13,7 +13,7 @@ unable to load in-cluster configuration, KUBERNETES_SERVICE_HOST and KUBERNETES_
 
 From KubeEdge v1.17.0, KubeEdge supports edge pods using `in-cluster config` mechanism to access Kube-APIServer. If you need to use `in-cluster config` feature, you need to enable `metaServer` and turn on `requireAuthorization` featureGate. The steps to perform the operation will be described in detail below.
 
-Please ref to [support in-cluster config proposal](https://github.com/kubeedge/kubeedge/blob/master/docs/proposals/inclusterconfig.md) to get more details about the design of this feature.
+Please ref to [support in-cluster config proposal](https://github.com/kubeedge/kubeedge/blob/master/docs/proposals/sig-node/inclusterconfig.md) to get more details about the design of this feature.
 
 
 ## Getting Started

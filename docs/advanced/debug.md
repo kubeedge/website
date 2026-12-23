@@ -144,7 +144,7 @@ sidebar_position: 3
     systemctl restart edgecore.service
     ```
 
-    If restarting EdgeCore fails, check if that is due to `kube-proxy` and kill it. **kubeedge** rejects it by default, we use a succedaneum called [edgemesh](https://github.com/kubeedge/kubeedge/blob/master/docs/proposals/edgemesh-design.md)
+    If restarting EdgeCore fails, check if that is due to `kube-proxy` and kill it. **kubeedge** rejects it by default, we use a succedaneum called [edgemesh](https://github.com/kubeedge/kubeedge/blob/master/docs/proposals/sig-networking/edgemesh-design.md)
 
     **Note:** It is important to avoid `kube-proxy` being deployed on edgenode and there are two methods to achieve this:
 
