@@ -96,7 +96,7 @@ spec:
 #### Ping
 1. 检测RESTful服务是否正常启动  
    Method: **GET**  
-   Url: https://127.0.0.1:7777/api/v1/ping  
+   Url: http://127.0.0.1:7777/api/v1/ping  
    Response: 
    ```json
    {
@@ -109,7 +109,7 @@ spec:
 #### 设备数据处理
 1. 获取设备数据  
    Method=**GET**  
-   Url: https://127.0.0.1:7777/api/v1/device/{deviceInstance-ID}/{propertyName}  
+   Url: http://127.0.0.1:7777/api/v1/device/{namespace}/{name}/{propertyName}  
    Response: 
    ```json
    {
@@ -121,14 +121,14 @@ spec:
         "PropertyName": "propertyName",
         "Value": "data",
         "Type": "dataType",
-        "CollectTimeStamp": 1692323855044
+        "TimeStamp": 1692323855044
         }
     }
    ```
 #### 设备元数据
 1. 获取设备模型  
    Method=**GET**  
-   Url: https://127.0.0.1:7777/api/v1/meta/model/{deviceInstance-ID}  
+   Url: http://127.0.0.1:7777/api/v1/meta/model/{namespace}/{name}  
    Response: 
    ```json
    {
@@ -160,7 +160,7 @@ spec:
 `propertyName` 根据你自己的 CRD 定义。
 
 1. 获取设备的所有设备方法  
-   Url: https://127.0.0.1:7777/api/v1/devicemethod/{deviceInstance-ID}  
+   Url: http://127.0.0.1:7777/api/v1/devicemethod/{namespace}/{name}  
    Response:
    ```json
    {
@@ -184,7 +184,7 @@ spec:
 获取设备方法的调用命令后，用户可以创建设备写入请求：
 
 2. 创建设备写入请求  
-   Url: https://127.0.0.1:7777/api/v1/devicemethod/{deviceInstance-ID}/{deviceMethodName}/{propertyName}/{data}  
+   Url: http://127.0.0.1:7777/api/v1/devicemethod/{namespace}/{name}/{deviceMethodName}/{propertyName}/{data}  
    Response:
    ```json
     {
