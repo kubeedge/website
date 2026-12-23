@@ -106,7 +106,7 @@ Port `7777` is enabled by default. User can change the Mapper API port in [confi
 #### Ping
 1. Detect whether the RESTful service starts normally  
    Method: **GET**  
-   Url: https://127.0.0.1:7777/api/v1/ping  
+   Url: http://127.0.0.1:7777/api/v1/ping  
    Response:
    ```json
    {
@@ -119,7 +119,7 @@ Port `7777` is enabled by default. User can change the Mapper API port in [confi
 #### Device Data
 1. Get device's Data  
    Method=**GET**  
-   Url: https://127.0.0.1:7777/api/v1/device/{deviceInstance-ID}/{propertyName}  
+   Url: http://127.0.0.1:7777/api/v1/device/{namespace}/{name}/{propertyName}  
    Response:
    ```json
    {
@@ -131,14 +131,14 @@ Port `7777` is enabled by default. User can change the Mapper API port in [confi
         "PropertyName": "propertyName",
         "Value": "data",
         "Type": "dataType",
-        "CollectTimeStamp": 1692323855044
+        "TimeStamp": 1692323855044
         }
     }
    ```
 #### Device MetaData
 1. Get device's Model  
    Method=**GET**  
-   Url: https://127.0.0.1:7777/api/v1/meta/model/{deviceInstance-ID}  
+   Url: http://127.0.0.1:7777/api/v1/meta/model/{namespace}/{name}  
    Response:
    ```json
    {
@@ -172,7 +172,7 @@ Port `7777` is enabled by default. User can change the Mapper API port in [confi
 `propertyName` according to your own CRD definition.
 
 1. Get all device methods of a device  
-   Url: https://127.0.0.1:7777/api/v1/devicemethod/{deviceInstance-ID}  
+   Url: http://127.0.0.1:7777/api/v1/devicemethod/{namespace}/{name}  
    Response:
    ```json
    {
@@ -196,7 +196,7 @@ Port `7777` is enabled by default. User can change the Mapper API port in [confi
 After obtaining the calling command of the device method, the user can create a device write request:
 
 2. Create device write request  
-   Url: https://127.0.0.1:7777/api/v1/devicemethod/{deviceInstance-ID}/{deviceMethodName}/{propertyName}/{data}  
+   Url: http://127.0.0.1:7777/api/v1/devicemethod/{namespace}/{name}/{deviceMethodName}/{propertyName}/{data}  
    Response:
    ```json
     {
