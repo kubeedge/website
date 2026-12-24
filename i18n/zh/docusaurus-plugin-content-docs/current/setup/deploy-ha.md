@@ -47,6 +47,14 @@ make image WHAT=cloudcore
 
 **注意：** 目前下面的manifests还不支持`kubectl logs`命令。如果需要，您需要手动修改更多配置。·
 
+其中两个manifest是示例文件。在创建资源之前，请先将它们复制为 `.yaml` 文件，然后编辑复制出的文件：
+
+```shell
+cd build/cloud/ha
+cp 02-ha-configmap.yaml.example 02-ha-configmap.yaml
+cp 03-ha-deployment.yaml.example 03-ha-deployment.yaml
+```
+
 ### 02-ha-configmap.yaml
 
 在`advertiseAddress`中配置CloudCore暴露给边缘节点的VIP地址，该VIP地址将被添加到CloudCore证书的SAN中。例如：
