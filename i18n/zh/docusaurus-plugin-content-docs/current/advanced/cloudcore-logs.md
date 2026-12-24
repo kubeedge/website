@@ -17,7 +17,7 @@ CloudCore can be deployed in two fundamentally different ways, each with a diffe
 | Deployment Mode | How Installed | Log Location |
 |---|---|---|
 | **Kubernetes Pod** | Helm chart or `keadm init` | `kubectl logs` (stdout) |
-| **Host binary / systemd** | `keadm init --with-edge-node=false` or manual binary | `journalctl` or `/var/log/kubeedge/` |
+| **Host binary / systemd** | `keadm deprecated init` or manual binary | `journalctl` or `/var/log/kubeedge/` |
 
 Identifying your deployment mode before proceeding will save time.
 
@@ -200,7 +200,7 @@ E0115 10:26:30.222222   1 certmanager.go:78] failed to get edge certificate from
 **Resolution steps:**
 - Verify `/etc/kubeedge/certs/` exists and is populated: `ls -la /etc/kubeedge/certs/`
 - Check certificate expiry: `openssl x509 -in /etc/kubeedge/certs/server.crt -noout -dates`
-- Re-run `keadm init` with `--force` to regenerate certificates
+- To regenerate the CloudCore certificate of a Helm (`keadm init`) install, delete the secret with `kubectl delete secret cloudcoresecret -n kubeedge`, then restart CloudCore
 
 ---
 
