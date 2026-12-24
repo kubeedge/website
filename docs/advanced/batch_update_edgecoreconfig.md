@@ -42,7 +42,7 @@ nodes:
       port: 22
       auth:
         type: password # Log in to the node using a password
-        privateKeyAuth:
+        passwordAuth:
           password: 'xxxxxx'
   - nodeName: edgenode2  # Unique name
     keadmCmd: "{{.cmd}} --set modules.edgeHub.enable=true,modules.metaManager.metaServer.enable=true" # Used in conjunction with keadm.cmdTplArgs
@@ -54,7 +54,7 @@ nodes:
       port: 22
       auth:
         type: password # Log in to the node using a password
-        privateKeyAuth:
+        passwordAuth:
           password: 'xxxxxx'
 maxRunNum: 5
 ```
@@ -87,7 +87,7 @@ nodes:
       port: 22
       auth:
         type: password
-        privateKeyAuth:
+        passwordAuth:
           password: 'xxxxxx'
   - nodeName: edgenode2 
     keadmCmd: "{{.cmd}} --set modules.edgeHub.enable=true,modules.metaManager.metaServer.enable=true"
@@ -99,7 +99,7 @@ nodes:
       port: 22
       auth:
         type: password
-        privateKeyAuth:
+        passwordAuth:
           password: 'xxxxxx'
 maxRunNum: 5
 ```
@@ -129,7 +129,7 @@ nodes:
       port: 22
       auth:
         type: password
-        privateKeyAuth:
+        passwordAuth:
           password: 'xxxxxx'
   - nodeName: edgenode2 
     keadmCmd: "{{.cmd}} --set modules.edgeHub.enable=true,modules.metaManager.metaServer.enable=true"
@@ -141,7 +141,7 @@ nodes:
       port: 22
       auth:
         type: password
-        privateKeyAuth:
+        passwordAuth:
           password: 'xxxxxx'
 maxRunNum: 5
 ```
@@ -171,7 +171,7 @@ nodes:
       port: 22
       auth:
         type: password
-        privateKeyAuth:
+        passwordAuth:
           password: 'xxxxxx'
   - nodeName: edgenode2 
     keadmCmd: "{{.cmd}} --set modules.edgeHub.enable=true,modules.metaManager.metaServer.enable=true"
@@ -183,7 +183,7 @@ nodes:
       port: 22
       auth:
         type: password
-        privateKeyAuth:
+        passwordAuth:
           password: 'xxxxxx'
 maxRunNum: 5
 ```
