@@ -47,6 +47,14 @@ We create k8s resources from the manifests in name order. Before creating, **che
 
 **Note:** Now the follow manifests don't support `kubectl logs` command yet. If need, you have to make more configuration manually.
 
+Two of the manifests are examples. Copy them to `.yaml` files and edit the copies before you create the resources:
+
+```shell
+cd build/cloud/ha
+cp 02-ha-configmap.yaml.example 02-ha-configmap.yaml
+cp 03-ha-deployment.yaml.example 03-ha-deployment.yaml
+```
+
 ### 02-ha-configmap.yaml
 
 Configure the VIP address of CloudCore which is exposed to the edge nodes in the `advertiseAddress`, which will be added to SANs in cert of CloudCore. For example:
