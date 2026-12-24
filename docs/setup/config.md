@@ -190,19 +190,16 @@ Verify the configurations before running `edgecore`
 
 3. Update the IP address and port of the KubeEdge CloudCore in the `modules.edgehub.websocket.server` and `modules.edgehub.quic.server` field. You need set cloudcore ip address.
 
-4. Configure the desired container runtime to be used as either docker or remote (for all CRI based runtimes including containerd). If this parameter is not specified docker runtime will be used by default
+4. Configure the container runtime endpoint. EdgeCore uses a CRI runtime such as containerd. On Linux the default endpoint is `unix:///run/containerd/containerd.sock`; change it if your runtime listens elsewhere.
 
     ```yaml
-    runtimeType: docker
+    modules:
+      edged:
+        tailoredKubeletConfig:
+          containerRuntimeEndpoint: unix:///run/containerd/containerd.sock
     ```
 
-    or
-
-    ```yaml
-    runtimeType: remote
-    ```
-
-5. If your runtime-type is remote, follow this guide [KubeEdge CRI Configuration](../setup/prerequisites/runtime.md) to setup KubeEdge with the remote/CRI based runtimes.
+5. Follow [KubeEdge CRI Configuration](../setup/prerequisites/runtime.md) to set up KubeEdge with your CRI runtime.
 
 
 
