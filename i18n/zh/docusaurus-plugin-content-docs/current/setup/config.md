@@ -192,19 +192,16 @@ kubectl apply -f ~/kubeedge/yaml/node.json
 
 3. 在 `modules.edgehub.websocket.server` 和 `modules.edgehub.quic.server` 字段中更新KubeEdge CloudCore的IP地址和端口。您需要设置 cloudcore 的IP地址。
 
-4. 配置docker或remote作为所需的runtime的容器（对于所有基于CRI的runtime（包括容器））。如果未指定此参数，则默认情况下将使用docker 作为 runtime 的容器
+4. 配置容器运行时的 endpoint。EdgeCore 使用 CRI 运行时（例如 containerd）。Linux 上的默认 endpoint 是 `unix:///run/containerd/containerd.sock`；如果您的运行时监听其他地址，请修改它。
 
     ```yaml
-    runtimeType: docker
+    modules:
+      edged:
+        tailoredKubeletConfig:
+          containerRuntimeEndpoint: unix:///run/containerd/containerd.sock
     ```
 
-    or
-
-    ```yaml
-    runtimeType: remote
-    ```
-
-5. 如果您的运行类型是remote，请遵循[KubeEdge CRI配置](../setup/prerequisites/runtime.md)指南来设置基于 remote/CRI 的运行时的KubeEdge。
+5. 请参考[KubeEdge CRI配置](../setup/prerequisites/runtime.md)指南来设置基于 CRI 运行时的KubeEdge。
 
     **注意：** 如果您的KubeEdge版本低于v1.3，则跳过步骤6-7。
 
