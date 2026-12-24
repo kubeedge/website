@@ -59,7 +59,7 @@ data:
 
 2. Modify EdgeCore configuration. 
 
-    Execute `vi /etc/kubeedge/config/edgecore.yaml` and then set `featureGates.requireAuthorization=true` and `metaServer.enable=true`
+    Execute `vi /etc/kubeedge/config/edgecore.yaml` and then set `featureGates.requireAuthorization=true` and `modules.metaManager.metaServer.enable=true`
 
 ```yaml
 apiVersion: edgecore.config.kubeedge.io/v1alpha2
@@ -68,9 +68,10 @@ kind: EdgeCore
 featureGates:
   requireAuthorization: true
 modules:
-...
-metaServer:
-  enable: true
+  ...
+  metaManager:
+    metaServer:
+      enable: true
 ...
 ```
 

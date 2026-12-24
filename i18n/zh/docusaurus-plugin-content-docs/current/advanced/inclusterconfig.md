@@ -59,7 +59,7 @@ data:
 
 2. 修改EdgeCore配置 
 
-   执行`vi /etc/kubeedge/config/edgecore.yaml`，配置 `featureGates.requireAuthorization=true` 以及 `metaServer.enable=true`
+   执行`vi /etc/kubeedge/config/edgecore.yaml`，配置 `featureGates.requireAuthorization=true` 以及 `modules.metaManager.metaServer.enable=true`
 
 ```yaml
 apiVersion: edgecore.config.kubeedge.io/v1alpha2
@@ -68,9 +68,10 @@ kind: EdgeCore
 featureGates:
   requireAuthorization: true
 modules:
-...
-metaServer:
-  enable: true
+  ...
+  metaManager:
+    metaServer:
+      enable: true
 ...
 ```
 
