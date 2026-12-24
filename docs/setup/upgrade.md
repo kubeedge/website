@@ -39,7 +39,7 @@ There are two ways to upgrade `edgecore`:
    the upgrade across many edge nodes in batches, with concurrency control
    and timeout handling. Available since KubeEdge v1.16. From v1.21 onward,
    the corresponding `keadm` commands are exposed as
-   `keadm edge upgrade`, `keadm edge backup`, and `keadm edge rollback`.
+   `keadm upgrade edge`, `keadm backup edge`, and `keadm rollback edge`.
    Refer to the release notes of your target version for the exact API and
    CLI shape.
 
@@ -188,8 +188,8 @@ keadm upgrade cloud --advertise-address=<the-exposed-ip> --kubeedge-version=<tar
 ```
 
 `<the-exposed-ip>` should match what you originally passed to
-`keadm init --advertise-address` so the regenerated certificates keep the
-same SANs. Run `keadm upgrade cloud --help` for the full list of flags.
+`keadm init --advertise-address`. The upgrade only uses it to generate the
+configuration and does not regenerate certificates. Run `keadm upgrade cloud --help` for the full list of flags.
 
 ### When CloudCore was installed from binaries
 
